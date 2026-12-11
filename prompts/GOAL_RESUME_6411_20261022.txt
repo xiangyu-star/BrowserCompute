@@ -1,0 +1,15 @@
+在 <WORKSPACE>/browser_compute 恢复6411 WebR有限验收goal，按AGENTS自主推进。先读 docs/GOAL_HANDOFF_20261022.md、ACTIVE_GOAL.md顶部、docs/STATE.md最新追加及证据；不重新做历史盘点。用户已接受UI（SESSION_UI_ACCEPTED_RESUME_IN_NEW_CHAT），旧thread工具goal仍paused，本命令开启新运行。
+
+目标只有四项，完成即结束，不自行扩数据或任务：
+1) 正式6411网页固定CSV4000genes×120cells及bundled完整15panels H5AD真实WebR Generate成功，修复profile、fallback=null、local no upload。
+2) 两固定输入与同版本Native R/Seurat/Presto比较：keys无缺无重；IDs/counts/groups/QC exact；FC/pct/U/AUC/p/padj/CP10K/tie等用已有冻结contract。输入hash/参数/版本/数值合同与排序工具规则须在运行前书面冻结；可生成Native参考，不得按结果改阈值。keyed≠ordering，15panel expectedkeys由fixedNative产生，不能套旧WASM75003行。
+3) 同一个bundled H5AD经正式OPFS→WebR路径完成，与ordinaryWebR的QC/keys/fields按同合同对齐，不开放式研究其它大输入。
+4) 最新已接受UI真实CSV/H5AD Generate、Results/Stats、PNG/PDF/TSV、params、rerender保持marker、cancel→retry正常；共享生命周期不必每输入重复取消。
+
+现有普通WebR已接网页，修复107包profile/持久Worker/binaryCSC可复用。OPFS bridge已接dispatch，但尚未验收；先修runtime profile_identity/backend_selection等普通路径信息和仍写旧WASM描述的statisticalContract，并检查每batch session串行/生命周期。binding独立review仍FAIL：有限修复crypto不可用failclosed、实际archive/core/manifest字节身份校验，合理缓存成本，不能只HEAD长度；不让手续反复阻断工程，但集中结验前必须处理。无需完整修复登记才能开发。
+
+CSV4000keys/18导出字段exact不等于directFC逐位相同（920尾差、max1.0214e-14，既有容差内）。CSV旧reference有order(gene)，别误称官方排序失败；candidate cell_D官方order仍待核查。4GiB候选cell_D17字段13exact+4容差内，不冒充正式product/full15。最新UI仅layout三viewport+179tests/build，旧32真实checks可复用证据但新样式需功能回归；180→179是两旧UI测试合并一项。
+
+产品 ../plot_multi_volcano，预览 http://localhost:<PORT>/multi-volcano-local/；dirty/untracked共享源码，无新commit，禁止reset/clean/回滚他人改动。保持 https://plot.xylab.tech/multi-volcano/ 已接受排版及背景，只有Runsettings/Localtaskstages可保留差异，不再增加结果区块/Hide details/内部滚动。旧conformance和原backend快照只读，不写FigFlow/6455。终端免安装、原始数据不上传；WebR失败明确报错不自动WASM回退，WASM仅显式对照。
+
+只做必要自带工程检查，结果对比有问题就修，同输入复测，不拆无尽微gate；集中独立science+code最终核验后，无影响结果/主要操作缺陷即goal完成。任意输入/API/全浏览器、发布license不作为本次完成条件；性能仅记录不加SLA。真实外部阻断如实报告，不伪PASS。任务前后持久化状态及有限证据。产品frontend可用 ../environment/bin/node node_modules/vite/bin/vite.js build 和支持Node下npm test。

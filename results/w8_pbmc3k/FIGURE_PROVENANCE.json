@@ -1,0 +1,26 @@
+[
+  {
+    "file": "W8_QC.png",
+    "source": "runtime/webr_raw10x_20261009/reviews/code/fresh/W8_QC.png",
+    "sha256": "c6f2fc7ddc0341ff3614deb701a4c9882011c0d2eb8d8c0f799e4e5f0a9cb23d",
+    "producer": "real Chromium WebR/R PNG; prior to cancellation-only repair; science independently unchanged"
+  },
+  {
+    "file": "W8_PCA.png",
+    "source": "runtime/webr_raw10x_20261009/reviews/code/fresh/W8_PCA.png",
+    "sha256": "52446f1a6ac4d3196241883d7e702da57023014c235dad5baeb225cafba20c75",
+    "producer": "real Chromium WebR/R PNG; prior to cancellation-only repair; science independently unchanged"
+  },
+  {
+    "file": "W8_UMAP.png",
+    "source": "runtime/webr_raw10x_20261009/reviews/code/fresh/W8_UMAP.png",
+    "sha256": "e6b471d9867f088e147f14f465bf8c6e0f0dc8892dec4c41006d89decf3e5e25",
+    "producer": "real Chromium WebR/R PNG; prior to cancellation-only repair; science independently unchanged"
+  },
+  {
+    "file": "W8_marker_dotplot.png",
+    "source": "runtime/webr_raw10x_20261009/reviews/code/fresh/W8_marker_dotplot.png",
+    "sha256": "3ce7ab27c2d67554f60a9371f894b437ff9ee971180062b8a00a5ad3279d56c9",
+    "producer": "real Chromium WebR/R PNG; prior to cancellation-only repair; science independently unchanged"
+  }
+]

@@ -1,0 +1,48 @@
+# Codex project profile: authorized FULL ACCESS. Load only on an isolated development server/user.
+# Project-local configuration needs a trusted project and compatible Codex version.
+model = "gpt-6.1-sol"
+model_reasoning_effort = "high"
+sandbox_mode = "danger-full-access"
+approval_policy = "never"
+
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 3
+default_subagent_model = "gpt-6.1-sol"
+default_subagent_reasoning_effort = "medium"
+
+[agents.repo_mapper]
+description = "只读审计历史项目，不改变原仓库"
+config_file = "agents/repo_mapper.toml"
+
+[agents.scientific_qa]
+description = "独立科学Gate审核与复核"
+config_file = "agents/scientific_qa.toml"
+
+[agents.code_reviewer]
+description = "独立代码与构建评审"
+config_file = "agents/code_reviewer.toml"
+
+[agents.security_qa]
+description = "数据隐私与依赖安全审核"
+config_file = "agents/security_qa.toml"
+
+[agents.skeptic]
+description = "独立反证和路线评审"
+config_file = "agents/skeptic.toml"
+
+[agents.webr_port]
+description = "WebR与R生信包移植"
+config_file = "agents/webr_port.toml"
+
+[agents.pyodide_port]
+description = "Pyodide与Python包移植"
+config_file = "agents/pyodide_port.toml"
+
+[agents.native_wasm_port]
+description = "同源C/C++/Fortran至WASM研究"
+config_file = "agents/native_wasm_port.toml"
+
+[agents.writer]
+description = "文档状态记录与精简交接"
+config_file = "agents/writer.toml"

@@ -1,0 +1,8 @@
+.env
+.env.*
+runtime/
+experiments/
+*.zip
+__pycache__/
+*.log
+.DS_Store

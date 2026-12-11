@@ -1,0 +1,20 @@
+# JS、WebR 和原版 Seurat：覆盖范围澄清
+2026-10-10。PROJECT WEBR_FIRST_GOAL仍ACTIVE。这里的原版迁移指同一PBMC基础workflow使用真正R包/原实现，不指Seurat全部API或更多分析任务。
+
+已有浏览器核心链均为rawcounts→QC→LogNormalize→VST/HVG→scaling/PCA→neighbors/SNN→clustering→UMAP→markers。JS旧项目还有固定PBMC人工映射及保留markers支持的annotation组件证据，当前WebR缺同等级注释闭环；双方均不能声称任意数据自动注释/全部Seurat能力。
+
+WebR图并非仅4类：W8同次完整run4图QC/PCA/UMAP/markerDotPlot。此前W1真实R统计hist/scatter/过滤boxplot；W2norm分布/表达boxplot/scatter；W3HVGmean-standardizedvariance、LOESS关系、cutoffrank；W4PCA谱/markercoloredPCA/HVGexpressionheatmap；W6clusterUMAP+CD3D/MS4A1/LYZ表达UMAP；W7markerDot/Top3heatmap/counts。继承无需重跑。组件图不自动等于当前rawfile同次E2E图，不把一般Rplot标成官方Seurat函数调用。
+
+缺项：WebR同次完整教程展示/三方逐图来源对照；标准VlnPlot QC/marker表达小提琴、官方LabelPoints HVG标注等具体版式未验；PCA谱已有，但完整PC选择解释/敏感性与annotation证据不足；按真实candidate聚类做独立marker支持的细胞类型命名UMAP及证据表未验。JS报告figureprovenance明确很多QC/HVG/Elbow/marker图是官方教程或NativeR，不能全称JSbrowser已经出过。JS真实browserPCA谱与UMAP组件重绘已有。GSE212890是另外数据、最新部分FAIL，不属于当前WebR固定PBMC覆盖。
+
+实际已验WebR/hybrid链采用baseR稀疏QC/norm、SeuratVST R控制流+R稀疏适配、HVG2000 scaling/exactDGESDD PCA、scran exactKNN/canonicalSNN/UMAP、原igraphWASMLeiden、原R4.4wilcox函数。官方Native参考RunPCA IRLBA/Annoy/默认Louvain/uwot/Presto等；不同成熟算法按结构/cluster/marker比较，不称原默认全部相同。原SeuratObject/Matrix/SparseCPP已单独验，但尚未接入这条已验旧链。
+
+原版PBMC目标：真实Read10X/CreateSeuratObject/PercentageFeatureSet/NormalizeData/FindVariableFeatures/ScaleData/RunPCA/FindNeighbors/FindClusters/RunUMAP/FindAllMarkers及人给映射RenameIdents/官方图，固定版本/参数/RNG和各函数默认backend，经同次rawinput与独立Native验证。原Rscript、浏览器localfileloader和等价明确adapter区分。新版官方Seurat5.5与参考5.3.1差异必须冻结，fullnamespace仍未加载。
+
+不在当前第一阶段承诺：SCTransform、batchintegration/anchors、WNN多模态、spatial、所有DE方法、所有SeuratAPI、任意dataset/lowmemory/自动biologicaltruth。它们是后续可分别验证的扩展，不是“完整原版PBMC”一词自动涵盖。
+
+当前原包升级：Matrix code56/science120；SeuratObject code135/science171；原Seurat C++SparseRowVar2/Std code57/science89，均fixedPBMC narrowPASS。完整Seurat首次library因RANN未下载timeout停，reticulate/uwot原Imports缺官方index尚未runtime到达。UWOT6/6仍无matchingSDKheaders，最终Range支持206但partial/wholehash未得，PARKED_SDK_ACQUISITION_INFRA非原源码不兼容/科学FAIL。长期路线保留，SDK将来新外部artifact才可重评，当前不第7。
+
+下一已派ORIGINAL_BACKEND_PBMC_CONTINUOUS_INTEGRATION：原SeuratObject/Matrix/SparseCPP接真实rawcounts连续链，本run自行生成mean/expectedvariance无fixture注入，提升原实现覆盖；非整Seuratnamespace成功。旧chain与PASSFAIL保留，独立code+science后方可升级结论。
+
+来源：runtime/webr_w1,w2,w3,w4,w6,w7_r44/RESULT_CARD.md；PPT_MILESTONE/W8_RAW10X_20261010；旧browser_scrna_conformance reports/2026-10-02-seurat-progress/figure_provenance.json与报告。旧资料严格只读。
